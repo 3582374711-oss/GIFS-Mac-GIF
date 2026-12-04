@@ -19,8 +19,8 @@ swiftc -O -swift-version 5 -target arm64-apple-macos14.0 \
   -o "$OUT/Contents/MacOS/GIFS"
 
 cp "$ROOT/Info.plist" "$OUT/Contents/Info.plist"
+cp "$ROOT/AppIcon.icns" "$OUT/Contents/Resources/AppIcon.icns"
 printf 'APPL????' > "$OUT/Contents/PkgInfo"
-rmdir "$OUT/Contents/Resources" 2>/dev/null || true
 
 codesign --force --sign - "$OUT"
 echo "built $OUT"

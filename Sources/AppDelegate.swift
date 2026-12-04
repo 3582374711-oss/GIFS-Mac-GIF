@@ -13,7 +13,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private var restoreEditor = false
 
     func applicationDidFinishLaunching(_ notification: Notification) {
-        NSApp.applicationIconImage = AppIcon.image()
         buildMenu()
         editor = FrameEditor(store: store)
         editor.onSave = { [weak self] in self?.saveGIF() }
@@ -323,24 +322,5 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private func menuItem(_ menu: NSMenu, _ title: String, _ action: Selector, _ key: String) {
         let item = menu.addItem(withTitle: title, action: action, keyEquivalent: key)
         item.target = self
-    }
-}
-
-enum AppIcon {
-    static func image() -> NSImage {
-        let size = NSSize(width: 256, height: 256)
-        let image = NSImage(size: size)
-        image.lockFocus()
-        NSColor(calibratedRed: 0.11, green: 0.13, blue: 0.15, alpha: 1).setFill()
-        NSBezierPath(roundedRect: NSRect(origin: .zero, size: size).insetBy(dx: 8, dy: 8), xRadius: 56, yRadius: 56).fill()
-        NSColor.systemGreen.setStroke()
-        let frame = NSBezierPath(roundedRect: NSRect(x: 58, y: 78, width: 140, height: 100), xRadius: 8, yRadius: 8)
-        frame.lineWidth = 12
-        frame.stroke()
-        NSColor.systemRed.setFill()
-        NSBezierPath(ovalIn: NSRect(x: 108, y: 108, width: 40, height: 40)).fill()
-        image.unlockFocus()
-        image.isTemplate = false
-        return image
     }
 }
