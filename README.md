@@ -8,13 +8,13 @@ Record a selected area of your Mac screen and save it as a looping GIF.
 
 需要 **macOS 14** 或更新系统。
 
-1. 打开 [Releases](https://github.com/3582374711-oss/GIFS-Mac录制GIF/releases/latest)，下载 `GIFS-macOS.zip`。
+1. 打开 [Releases](https://github.com/3582374711-oss/GIFS-Mac-GIF/releases/latest)，下载 `GIFS-macOS.zip`。
 2. 解压后把 `GIFS.app` 拖进「应用程序」。
 3. 第一次打开如果系统提示无法验证开发者：在 Finder 里按住 Control 点 `GIFS.app`，选「打开」。
 
 Requires **macOS 14** or later.
 
-1. Open [Releases](https://github.com/3582374711-oss/GIFS-Mac录制GIF/releases/latest) and download `GIFS-macOS.zip`.
+1. Open [Releases](https://github.com/3582374711-oss/GIFS-Mac-GIF/releases/latest) and download `GIFS-macOS.zip`.
 2. Unzip it and move `GIFS.app` into Applications.
 3. If macOS says the developer cannot be verified, Control-click `GIFS.app` in Finder and choose Open.
 
